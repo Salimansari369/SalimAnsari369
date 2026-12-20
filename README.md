@@ -54,7 +54,7 @@ Hi, I'm **Salim Ansari**. I build software that sits at the intersection of **au
 * 🏫 **Campus:** **Symbiosis Institute of Technology (SIT), Nagpur**
 * 🏛️ **University:** **Symbiosis International (Deemed University)**
 * 💼 **Industry Experience:** Software & AI Engineering Intern (**Maincrafts**)
-* 📄 **Research:** Published Academic Research Copy (**Springer**)
+* 📄 **Research:** Published Academic Research Paper (**Springer**)
 * 🚀 **Core Focus:** Multi-Agent LLM Orchestration, Agentic Workflows, Applied ML Benchmarking, and Scalable Backend Systems.
 * 💡 **Philosophy:** *"I started coding seriously because I wanted to build intelligent systems I wished existed."*
 
@@ -119,11 +119,11 @@ Hi, I'm **Salim Ansari**. I build things that sit somewhere between machine lear
 
 | Milestone | Category | Organization / Publisher | Highlights |
 |:---:|:---:|:---:|:---|
-| 📄 **Published Research Copy** | Academic Publication | **Springer** | Deep Learning, Machine Learning & Applied Computing |
+| 📄 **Published Research Paper** | Academic Publication | **Springer** | Deep Learning, Machine Learning & Applied Computing |
 | 💼 **Software / AI Engineering Internship** | Industry Experience | **Maincrafts** | Full-Stack web integration, software lifecycle, and practical engineering |
 | 🤖 **Agentic Literature Synthesis Platform** | AI Architecture | **Symbiosis SIT Nagpur** | Autonomous multi-agent pipeline synthesizing academic papers into reports |
-| 🏆 **Hack-o-Week 5th Sem Master** | University Lab Portfolio | **Academic Labs** | 5 engineering challenges: REST APIs, Linear Algebra for ML, and Clustering |
-| ⚡ **JavaScript Full Practical Suite** | Web Engineering Labs | **Curriculum Labs** | 9 end-to-end practicals spanning DOM, storage persistence, regex, and UI modules |
+| 🏆 **Hack-o-Week 5th Sem Master** | University Lab Portfolio | **Academic Labs** | 9 engineering modules: REST APIs, EDA, ML, Clustering, PCA/t-SNE, Ensembles & Deep Learning |
+| ⚡ **JavaScript Full Practical Suite** | Web Engineering Labs | **Curriculum Labs** | 12 end-to-end practicals spanning DOM, storage, regex, AJAX, timers & ES6 modules |
 
 </div>
 
@@ -297,9 +297,9 @@ Hi, I'm **Salim Ansari**. I build things that sit somewhere between machine lear
 | **[Automated Research Review Assistant](https://github.com/Salimansari369/Automated-Research-Review-Assistant)** | Autonomous AI | Multi-Agent literature discovery, citation analysis & formatted docx generation | `Python` `Gradio` `Agentic AI` `LLMs` |
 | **[NOIRÉ](https://github.com/Salimansari369/NOIRE--Full-stack-Task-1-)** | Luxury Web | High-fashion editorial perfume landing experience with ambient glow effects | `Semantic HTML5` `CSS Grid` `UI/UX` |
 | **[CampusCare (Hack-o-Week)](https://github.com/Salimansari369/Hack-o-Week-odd-5sem-2026-2027)** | Facility REST API | Campus equipment and infrastructure ticket management microservice | `Python` `Flask` `SQLite` `REST` |
-| **[JavaScript Lab Suite](https://github.com/Salimansari369/javascript)** | Web Engineering | 9 full practicals covering DOM manipulation, async operations, storage & regex | `JavaScript` `DOM APIs` `Async/Await` `Web` |
+| **[JavaScript Lab Suite](https://github.com/Salimansari369/javascript)** | Web Engineering | 12 full practicals covering DOM manipulation, AJAX/Fetch, timers, ES6 modules, storage & regex | `JavaScript` `DOM APIs` `AJAX` `ES6` |
 | **[MediLinks](https://github.com/Salimansari369/medilink)** | Healthcare Portal | Doctor appointment reservation engine with input validation & Node server | `JavaScript` `Node.js` `HTML5` `CSS3` |
-| **[Compiler Design Lab](https://github.com/Salimansari369/CC_Lab_Sem_V)** | Systems / Compilers | Lexical analyzers & Yacc parsers with token counters & syntax validation | `C` `Flex` `Bison` `Systems` |
+| **[Compiler Design Lab](https://github.com/Salimansari369/CC_Lab_Sem_V)** | Systems / Compilers | 12 Lex & Yacc practicals: token counters, parsers, syntax validation & ICG | `C` `Flex` `Bison` `Systems` |
 
 </sub>
 
